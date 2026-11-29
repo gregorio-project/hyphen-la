@@ -202,27 +202,32 @@ function containsAccent(word)
    end
 end
 
+function removeAccent(word)
+   word = string.gsub(word,"á","a")
+   word = string.gsub(word,"é","e")
+   word = string.gsub(word,"í","i")
+   word = string.gsub(word,"ó","o")
+   word = string.gsub(word,"ú","u")
+   word = string.gsub(word,"ý","y")
+   word = string.gsub(word,"ǽ","æ")
+   word = string.gsub(word,"œ́","œ")
+   word = string.gsub(word,"Á","A")
+   word = string.gsub(word,"É","E")
+   word = string.gsub(word,"Í","I")
+   word = string.gsub(word,"Ó","O")
+   word = string.gsub(word,"Ú","U")
+   word = string.gsub(word,"Ý","Y")
+   word = string.gsub(word,"Ǽ","Æ")
+   word = string.gsub(word,"Œ́","Œ")
+   return word
+end
+
 function readAccentedWords(fileName,list)
    local inputStream = assert(io.open(fileName,"r"))
    io.input(inputStream)
    for line in io.lines() do
       if containsAccent(line) then
-         local word = string.gsub(line,"á","a")
-         word = string.gsub(word,"é","e")
-         word = string.gsub(word,"í","i")
-         word = string.gsub(word,"ó","o")
-         word = string.gsub(word,"ú","u")
-         word = string.gsub(word,"ý","y")
-         word = string.gsub(word,"ǽ","æ")
-         word = string.gsub(word,"œ́","œ")
-         word = string.gsub(word,"Á","A")
-         word = string.gsub(word,"É","E")
-         word = string.gsub(word,"Í","I")
-         word = string.gsub(word,"Ó","O")
-         word = string.gsub(word,"Ú","U")
-         word = string.gsub(word,"Ý","Y")
-         word = string.gsub(word,"Ǽ","Æ")
-         word = string.gsub(word,"Œ́","Œ")
+         local word = removeAccent(line)
          if list[word] then
             -- print('Duplicate in file "'..fileName..'": '..list[word].."/"..line)
             -- duplicate = true
@@ -336,6 +341,13 @@ end
 for key, word in pairs(italian) do
    if not liturgical[key] then
       print('Missing word in file "'..liturgicalFile..'": '..word)
+      wordListsDiffer = true
+   end
+end
+
+for key, word in pairs(accented) do
+   if not liturgical[key] then
+      print('Missing word in file "'..liturgicalFile..'": '..removeAccent(word))
       wordListsDiffer = true
    end
 end

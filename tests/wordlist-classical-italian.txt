@@ -807,7 +807,6 @@ ad-iu-bi-lo
 ad-iu-di-ca-tio
 ad-iu-di-ca-tus
 ad-iu-di-co
-ad-iue-ro
 ad-iu-ga-tus
 ad-iu-men-tum
 ad-iunc-tio
@@ -833,7 +832,9 @@ ad-iu-tus
 ad-iu-va
 ad-iu-va-men
 ad-iu-va-tio
+ad-iu-ve-ro
 ad-iu-vo
+ad-ive-ro
 ad-ji-cio
 ad-la-bor
 ad-lap-sus
@@ -925,6 +926,7 @@ ad-si-tis
 ad-so-leo
 ad-so-no
 ad-sto
+ad-stre-pe-re
 ad-stre-po
 ad-strin-go
 ad-stu-peo
@@ -1044,6 +1046,7 @@ al-cyo-neus
 Aleus
 ali-un-de
 al-le-lu-ia
+al-le-lu-ja
 al-neus
 Aloeus
 Al-pheus
@@ -1672,7 +1675,6 @@ am-pul-la-ceus
 amyg-da-leus
 ana-bath-mus
 ana-stro-phe
-aneu-rys-ma
 an-gue
 an-guea
 an-gueæ
@@ -1799,7 +1801,6 @@ Apol-lo-pha-nes
 apo-lo-ga-tio
 apo-lo-ge-ti-con
 apo-lo-gia
-apo-lo-gis-mos
 apo-lo-go
 apo-lo-gus
 apo-ly-te-rium
@@ -1807,7 +1808,6 @@ apo-me-li
 Apo-nia-na
 Apo-nus
 apo-pha-sis
-apo-phleg-ma-tis-mos
 apo-phleg-ma-ti-zo
 apo-pho-ne-ma
 apo-pho-re-ta
@@ -1828,6 +1828,7 @@ Apo-ri-dos
 apo-ries
 apo-rior
 apor-ria
+apo-sco-peuon
 apo-sio-pe-sis
 apo-sple-nos
 apo-stro-pha
@@ -1835,9 +1836,6 @@ apo-stro-phe
 apo-stro-phos
 apo-tac-ti-tæ
 apo-ta-mia
-apo-te-les-ma
-apo-te-les-ma-ti-ce
-apo-te-les-ma-ti-cus
 apo-the-ca
 apo-the-ca-rius
 apo-the-co
@@ -2331,7 +2329,6 @@ ba-li-neum
 bal-neum
 bal-sa-meus
 bal-teus
-bap-tis-mi
 ba-si-leum
 Bas-sa-reus
 be-ne-dic-tus
@@ -2424,7 +2421,7 @@ can-neus
 Ca-pa-neus
 Ca-peus
 Ca-pha-reus
-ca-phar-naum
+Ca-phar-naum
 ca-pil-la-ceus
 ca-pi-ta-neus
 ca-preus
@@ -2444,6 +2441,7 @@ car-ti-la-gi-neus
 ca-ryi-tes
 ca-seum
 Ca-ta-bath-mos
+ca-ta-sceua
 ca-ta-stro-ma
 ca-ta-stro-pha
 ca-ta-tech-nos
@@ -2457,7 +2455,6 @@ ce-dreus
 ce-drus
 Ce-læ-neus
 Ce-leus
-ce-leus-ma
 cen-tau-reum
 Cen-tau-reus
 Ce-pheus
@@ -2489,7 +2486,6 @@ chlo-reus
 Chœ-ro-gryl-lus
 cho-reus
 Cho-reu-sæ
-chris-ma-te
 ci-cho-reum
 ci-ne-ra-ceus
 ci-ne-reum
@@ -2525,7 +2521,6 @@ cir-cum-fluo
 cir-cum-fo-ra-neus
 cir-cum-fun-do
 cir-cum-gre-dior
-cir-cum-ia
 cir-cum-ia-ceo
 cir-cum-icio
 cir-cum-iec-tus
@@ -2594,7 +2589,7 @@ cir-cum-ver-to
 cir-cum-vo-lu-tor
 cir-cum-vol-vo
 cis-al-pi-nus
-cis-rhe-na-nus
+Cis-rhe-na-nus
 Cis-seus
 ci-tha-rœ-do-rum
 ci-treum
@@ -4304,6 +4299,7 @@ deu-te-riis
 deu-te-rio
 deu-te-rio-rum
 deu-te-rios
+deute-ris
 deu-te-rium
 deu-te-rius
 deu-te-ro
@@ -4391,7 +4387,7 @@ di-spo-lia-re
 di-spo-lio
 di-spon-deus
 di-spon-dius
-dis-qui-rio
+dis-qui-ro
 dis-qui-si-tio
 dis-rum-po
 dis-sæ-pio
@@ -4557,6 +4553,7 @@ di-stri-gi-lo
 di-strin-go
 di-strin-gunt
 di-strin-gun-tur
+diur-nus
 di-xi
 di-xit
 doch-mia-cus
@@ -4812,7 +4809,7 @@ en-theus
 enu-triet
 eo
 Eoa
-eoad
+eo-ad
 eo-rum
 eos
 Eous
@@ -4841,7 +4838,6 @@ Epi-cha-ris
 Epi-char-mus
 epi-chi-re-ma
 epi-chy-sis
-epi-ci-tha-ris-ma
 Epi-cle-rus
 epi-cli-nium
 epi-clin-tæ
@@ -4893,7 +4889,6 @@ epi-me-dion
 epi-me-las
 epi-me-nia
 Epi-me-ni-des
-epi-me-ris-mos
 Epi-me-theus
 Epi-me-this
 epi-me-trum
@@ -5000,7 +4995,9 @@ eth-ni-ce
 eth-ni-cus
 et-iam
 et-si
+Eua-gon
 euax
+Eua-zæ
 Eu-ba-ges
 Eu-bius
 Eu-bœa
@@ -5038,6 +5035,7 @@ Eu-do-ses
 Eu-do-xia
 Eu-do-xus
 Eu-dra-ci-num
+Euel-pi-des
 Eu-fro-nius
 eu-ga-lac-ton
 Eu-ga-mius
@@ -5108,7 +5106,6 @@ eun-tis
 eun-tium
 eu-nu-chi-nus
 eu-nu-chion
-eu-nu-chis-mus
 eu-nu-cho
 eu-nu-chus
 Eu-nus
@@ -5223,7 +5220,6 @@ Eu-xe-ni-das
 Eu-xi-nus
 eu-zo-mon
 Evæi
-Eva-gon
 Eva-go-ras
 Evan-der
 evan-ge-li-cus
@@ -5236,8 +5232,6 @@ Evan-thia
 Evan-thius
 Evar-chus
 Eva-thlus
-Eva-zæ
-Evel-pi-des
 Eve-nor
 Eve-nos
 ever-ga-neus
@@ -5266,7 +5260,7 @@ ex-ire
 ex-ob-ru-tus
 ex-ob-se-cro
 exo-dium
-exo-dus
+Ex-odus
 exor-ci-so
 exor-ci-zo
 ex-pe-ri-men-tum
@@ -5732,7 +5726,7 @@ gy-næ-ceum
 gyp-seus
 Gy-theum
 ha-beat
-hae-mor-rhoia
+hæ-mor-rhoia
 ha-lieus
 ha-lieu-ti-cus
 ha-li-pleu-mon
@@ -5772,7 +5766,7 @@ Hian-teus
 hia-re
 hie-mo
 hiems
-hie-ro-ny-mus
+Hie-ro-ny-mus
 hin-nu-leus
 hio
 hip-peus
@@ -5837,7 +5831,6 @@ idio-ma
 idio-ta
 idio-ti-ce
 idio-ti-cus
-idio-tis-mus
 id-ip-sum
 Id-mon
 ido-la-tria
@@ -6445,7 +6438,7 @@ ind-uti-lia
 ind-uti-li-bus
 ind-uti-lis
 ind-uti-lium
-in-du-tio-ma-rus
+In-du-tio-ma-rus
 ind-utis
 ind-uto
 ind-utor
@@ -8803,6 +8796,7 @@ iun-ceus
 iun-gunt
 iun-gun-tur
 iu-reus
+je-ju-nium
 la-by-rin-theus
 lac-ta-neus
 lac-teus
@@ -9314,7 +9308,7 @@ ni-treus
 ni-veus
 noc-tur-no
 nœ-geum
-no-vem-bris
+No-vem-bris
 no-vis-si-me
 nu-ceus
 nu-cleus
@@ -12893,7 +12887,6 @@ præ-ut
 præ-va-leo
 præ-ve-nio
 Pri-neus
-pro-ce-leus-ma-ti-cus
 pro-cin-gunt
 pro-cin-gun-tur
 pro-cu-buis
@@ -15137,9 +15130,10 @@ re-lan-guis-set
 re-lan-guis-se-tis
 re-lan-guit
 re-li-cum
-re-li-cuom
+re-li-cuos
+re-li-cuum
 re-li-cuus
-re-li-quom
+re-li-quos
 re-li-quum
 re-li-quus
 re-pan-gunt
@@ -15354,7 +15348,6 @@ rheu
 rheu-bar-ba-rum
 rheu-ma
 rheu-ma-ti-cus
-rheu-ma-tis-mus
 rheu-ma-ti-zo
 rheu-pon-ti-cum
 Rhi-peus
@@ -15536,7 +15529,6 @@ So-leus
 so-li-fer-reum
 so-li-ta-neus
 sol-li-fer-reum
-so-lœ-cis-mis
 sol-po-reus
 sol-vo
 som-nia
@@ -17599,6 +17591,7 @@ su-per-ple-nus
 su-per-po-no
 su-per-po-si-tio
 su-per-pro-icio
+su-per-pro-ji-cio
 su-per-qua-dri-par-tiens
 su-per-qua-dri-quin-tus
 su-per-quam

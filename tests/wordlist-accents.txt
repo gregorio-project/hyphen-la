@@ -1615,6 +1615,8 @@ adsítis
 ádsitis
 adsóleo
 ádsono
+adstrepére
+adstrépere
 ádstrepo
 adstríngo
 adstúpeo
@@ -1685,7 +1687,6 @@ aéneus
 æráneus
 aéreus
 ǽreus
-aescúleus
 æscúleus
 Æsopéus
 Æstrǽum
@@ -2599,8 +2600,7 @@ Apóridos
 apóries
 apórior
 aporría
-Aposcopéuon
-Aposcopévon
+aposcopéuon
 aposiopésis
 aposphragísma
 aposplénos
@@ -2875,13 +2875,6 @@ aspúrgo
 assentáneus
 asséstrix
 assístrix
-asstipulári
-asstrepére
-asstrépere
-asstringére
-asstríngere
-asstríngo
-asstupére
 assúmptio
 assuspiráre
 assuspíro
@@ -3410,7 +3403,7 @@ castriciánus
 castrícius
 Castrimœniénses
 Catabáthmos
-catascéva
+catascéua
 catástroma
 catástropha
 catatéchnos
@@ -3569,9 +3562,7 @@ circumvérto
 circumvolútor
 circumvólvo
 cisalpínus
-Cisalpínus
 Císpius
-cisrhenánus
 Cisrhenánus
 citharístria
 citharœdórum
@@ -4603,8 +4594,6 @@ consputáre
 consputávi
 conspúto
 conspútum
-constæísti
-constæístis
 constánter
 constántia
 consternátio
@@ -5206,7 +5195,7 @@ desuspício
 detríbuis
 Deucálides
 Deucálion
-Déultum
+Deúltum
 deúngo
 deúngunt
 deungúntur
@@ -5631,6 +5620,7 @@ disputatórius
 disputátrix
 disputávi
 dísputo
+disquíro
 disquisítio
 disrúmpo
 dissǽpio
@@ -5859,7 +5849,6 @@ distratúrum
 distratúrus
 distrátus
 distráveram
-distravérams
 distraverámus
 distravérant
 distravéras
@@ -5886,8 +5875,6 @@ distravissétis
 distravísti
 distravístis
 distrávit
-distravíti
-distravítis
 distráxeram
 distraxerámus
 distráxerant
@@ -5982,7 +5969,6 @@ dracóneus
 dracónteus
 Dryúsa
 duráteus
-durérer
 duréus
 dýscolis
 dyspépsia
@@ -6273,7 +6259,7 @@ Eóa
 eóad
 eórum
 Eóus
-Epaphra
+Épaphra
 Épaphras
 Epaphródito
 Epaphróditum
@@ -6464,8 +6450,9 @@ ethnicális
 éthnicus
 étiam
 Éuagon
+Éuagon
 eúax
-Éuazæ
+Euázæ
 Eubáges
 Éubius
 Eubœ́a
@@ -6502,6 +6489,7 @@ Eudóxia
 Eudóxus
 Eudrácinum
 Euélpides
+Euélpides
 Euelpístus
 Eufrónius
 eugalácton
@@ -6517,7 +6505,6 @@ Euhémerus
 Euhíppe
 Euhíppia
 Éuhius
-éuhoe
 Euhýdrium
 Eulǽus
 Eulália
@@ -6596,7 +6583,6 @@ Euphórion
 Euphránor
 Euphrásius
 Euphrátes
-Euphron
 éuphrone
 Euphrónius
 Euphrósyna
@@ -6689,7 +6675,6 @@ Euxénidas
 Euxínus
 euzómon
 Evǽi
-Evagon
 Evágoras
 Evánder
 evangélicus
@@ -6702,9 +6687,7 @@ Evánthes
 Evanthía
 Evánthius
 Evárchus
-Evathlus
-Evazæ
-Evélpides
+Évathlus
 Evelpístus
 Evénor
 Evénos
@@ -7307,7 +7290,6 @@ Hispaniénsis
 Hispanórum
 Hispánus
 híspidus
-Hístri
 Hístria
 histricósus
 histrículus
@@ -7421,7 +7403,6 @@ Idumǽa
 Idýia
 idýllium
 ieiúnium
-Iésus
 Ignátius
 ígneus
 ignispícium
@@ -10438,7 +10419,6 @@ interstratúrum
 interstratúrus
 interstrátus
 interstráveram
-interstravérams
 interstraverámus
 interstravérant
 interstravéras
@@ -10454,7 +10434,7 @@ interstravéritis
 interstravéro
 interstravérunt
 interstrávi
-interstravímus
+interstrávimus
 interstravísse
 interstravíssem
 interstravissémus
@@ -10472,8 +10452,6 @@ intérsum
 intérsumus
 intérsunt
 intersúnto
-intertravísti
-intertravístis
 intérula
 intérulæ
 intérulam
@@ -11568,7 +11546,6 @@ obícias
 obíciat
 obiciátis
 obiciátur
-obiciebǽmus
 obiciébam
 obiciebámini
 obiciebámur
@@ -11810,7 +11787,6 @@ objícias
 objíciat
 objiciátis
 objiciátur
-objiciebǽmus
 objiciébam
 objiciebámini
 objiciebámur
@@ -12259,7 +12235,7 @@ obrúere
 obrússa
 óbrutus
 obryzátus
-obryziácus
+obryzíacus
 obrýzum
 obrýzus
 obsǽpio
@@ -12326,13 +12302,13 @@ Obsiánus
 obsíbilo
 obsidátus
 obsídeo
-Obsídiæ
 obsidiális
 Obsidiánus
 obsídio
 obsidionális
 obsídior
 obsídium
+Obsídius
 obsído
 obsignátio
 obsignátor
@@ -12755,7 +12731,6 @@ octóiugis
 ocúleus
 odéum
 œcuménica
-oéstrus
 Œstrýmnicus
 Œstrýmnides
 offríngunt
@@ -13508,7 +13483,6 @@ perstratúrum
 perstratúrus
 perstrátus
 perstráveram
-perstravérams
 perstraverámus
 perstravérant
 perstravéras
@@ -14300,7 +14274,6 @@ præjício
 præligáneum
 prælóngum
 prælóngus
-prælónguum
 prælústris
 præminístra
 præminístri
@@ -15052,7 +15025,6 @@ prætereúndo
 prætereundórum
 prætereúndos
 prætereúndum
-praetereúndus
 prætereúndus
 prætéreunt
 prætereúnte
@@ -15150,9 +15122,7 @@ præteriíssent
 præteriísses
 præteriísset
 præteriissétis
-praeteríisti
 præteriísti
-praeteríistis
 præteriístis
 prætériit
 præterímini
@@ -15261,8 +15231,6 @@ prætérvolo
 prætéxtus
 prætíngunt
 prætingúntur
-prætriísti
-prætriístis
 prætríta
 prætrítæ
 prætrítam
@@ -15277,8 +15245,7 @@ prætrítos
 prætrítu
 prætrítum
 prætritúra
-praetritúræ
-prætrituræ
+prætritúræ
 prætritúram
 prætriturárum
 prætritúras
@@ -15315,8 +15282,8 @@ prætrivíssent
 prætrivísses
 prætrivísset
 prætrivissétis
-praetrivísti
-praetrivístis
+prætrivísti
+prætrivístis
 prætrívit
 præúngunt
 præungúntur
@@ -16321,6 +16288,7 @@ proditióni
 proditiónibus
 proditiónis
 proditiónum
+proditiórum
 prodítios
 próditis
 prodítium
@@ -16452,8 +16420,6 @@ prœ́lio
 prœ́lior
 prœliórum
 prœ́lium
-prœtæísti
-prœtæístis
 profríngunt
 profringúntur
 profúeram
@@ -16659,7 +16625,6 @@ prostratúrum
 prostratúrus
 prostrátus
 prostráveram
-prostravérams
 prostraverámus
 prostravérant
 prostráverant
@@ -17467,8 +17432,6 @@ redeúntibus
 redeúntis
 redeúntium
 redeúnto
-redexspectáre
-redexspécto
 redhíbeo
 redhóstio
 redíbam
@@ -17594,6 +17557,8 @@ redúlcero
 redúndo
 redúvia
 reexspectáre
+reexspectáre
+reexspécto
 reexspécto
 reflámmo
 reflécto
@@ -17680,8 +17645,10 @@ relanguísti
 relanguístis
 relánguit
 rélicum
+relícuos
 relícuum
 relícuus
+réliquos
 réliquum
 réliquus
 repandiróstrus
@@ -17936,6 +17903,7 @@ ruspári
 Rúspina
 rússeus
 rutáceus
+sabachtani
 sácceus
 saccopáthna
 sagéstrum
@@ -18616,7 +18584,6 @@ subterstratúrum
 subterstratúrus
 subterstrátus
 subterstráveram
-subterstravérams
 subterstraverámus
 subterstravérant
 subterstravéras
@@ -20085,7 +20052,6 @@ superinstratúrum
 superinstratúrus
 superinstrátus
 superinstráveram
-superinstravérams
 superinstraverámus
 superinstravérant
 superinstravéras
@@ -20444,7 +20410,6 @@ superstratúrum
 superstratúrus
 superstrátus
 superstráveram
-superstravérams
 superstraverámus
 superstravérant
 superstravéras

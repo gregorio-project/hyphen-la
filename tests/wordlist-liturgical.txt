@@ -730,7 +730,7 @@ abs-ti-nen-to
 abs-ti-nen-tor
 abs-ti-nen-tur
 abs-ti-ne-o
-abs-ti-ne-o-ra
+abs-ti-ne-or
 abs-ti-ne-re
 abs-ti-ne-rem
 abs-ti-ne-re-mi-ni
@@ -755,7 +755,6 @@ abs-ti-ne-to
 abs-ti-ne-tor
 abs-ti-ne-to-te
 abs-ti-ne-tur
-abs-ti-ni
 abs-ti-nu-e-ram
 abs-ti-nu-e-ra-mus
 abs-ti-nu-e-rant
@@ -1502,7 +1501,6 @@ ad-iu-bi-lo
 ad-iu-di-ca-ti-o
 ad-iu-di-ca-tus
 ad-iu-di-co
-ad-iu-e-ro
 ad-iu-ga-tus
 ad-iu-men-tum
 ad-iunc-ti-o
@@ -1528,7 +1526,9 @@ ad-iu-tus
 ad-iu-va
 ad-iu-va-men
 ad-iu-va-ti-o
+ad-iu-ve-ro
 ad-iu-vo
+ad-i-ve-ro
 ad-ji-ci-o
 ad-la-bor
 ad-lap-sus
@@ -1633,6 +1633,7 @@ ad-si-tis
 ad-so-le-o
 ad-so-no
 ad-sto
+ad-stre-pe-re
 ad-stre-po
 ad-strin-go
 ad-stu-pe-o
@@ -1774,6 +1775,7 @@ a-li-cas-trum
 a-li-quan-tis-per
 a-li-un-de
 al-le-lu-ia
+al-le-lu-ja
 al-ne-us
 A-lo-e-us
 Al-phe-us
@@ -2630,8 +2632,7 @@ A-po-ri-dos
 a-po-ri-es
 a-po-ri-or
 a-por-ri-a
-A-pos-co-peu-on
-A-pos-co-pe-von
+a-pos-co-peu-on
 a-po-si-o-pe-sis
 a-po-sphra-gis-ma
 a-po-sple-nos
@@ -3415,7 +3416,7 @@ can-ne-us
 Ca-pa-ne-us
 Ca-pe-us
 Ca-pha-re-us
-ca-phar-na-um
+Ca-phar-na-um
 ca-pil-la-ce-us
 ca-pis-tra-ri-us
 ca-pis-tro
@@ -3466,7 +3467,7 @@ Cas-tri-mœ-ni-en-ses
 cas-tro
 cas-trum
 Ca-ta-bath-mos
-ca-ta-sce-va
+ca-ta-sceu-a
 ca-ta-stro-ma
 ca-ta-stro-pha
 ca-ta-tech-nos
@@ -3566,7 +3567,6 @@ cir-cum-flu-o
 cir-cum-fo-ra-ne-us
 cir-cum-fun-do
 cir-cum-gre-di-or
-cir-cum-ia
 cir-cum-ia-ce-o
 cir-cum-i-ci-o
 cir-cum-iec-tus
@@ -3638,7 +3638,7 @@ cir-cum-vo-lu-tor
 cir-cum-vol-vo
 cis-al-pi-nus
 Cis-pi-us
-cis-rhe-na-nus
+Cis-rhe-na-nus
 Cis-se-us
 ci-tha-ris-tri-a
 ci-tha-rœ-do-rum
@@ -5327,7 +5327,7 @@ de-su-spi-ci-o
 de-tri-bu-is
 Deu-ca-li-des
 Deu-ca-li-on
-Deul-tum
+De-ul-tum
 de-un-go
 de-un-gunt
 de-un-gun-tur
@@ -5524,6 +5524,7 @@ deu-te-ri-is
 deu-te-ri-o
 deu-te-ri-o-rum
 deu-te-ri-os
+de-u-te-ris
 deu-te-ri-um
 deu-te-ri-us
 deu-te-ro
@@ -5745,7 +5746,7 @@ dis-pu-ta-to-ri-us
 dis-pu-ta-trix
 dis-pu-ta-vi
 dis-pu-to
-dis-qui-ri-o
+dis-qui-ro
 dis-qui-si-ti-o
 dis-rum-po
 dis-sæ-pi-o
@@ -6080,6 +6081,7 @@ dis-tri-vit
 dis-trun-co
 dis-tur-ba-ti-o
 dis-tur-bo
+di-ur-nus
 di-xi
 di-xit
 doch-mi-a-cus
@@ -6614,7 +6616,9 @@ eth-ni-ce
 eth-ni-cus
 et-i-am
 et-si
+Eu-a-gon
 e-u-ax
+Eu-a-zæ
 Eu-ba-ges
 Eu-bi-us
 Eu-bœ-a
@@ -6654,6 +6658,8 @@ Eu-do-ses
 Eu-do-xi-a
 Eu-do-xus
 Eu-dra-ci-num
+Eu-el-pi-des
+Eu-el-pis-tus
 Eu-fro-ni-us
 eu-ga-lac-ton
 Eu-ga-mi-us
@@ -6849,7 +6855,6 @@ Eu-xe-ni-das
 Eu-xi-nus
 eu-zo-mon
 E-væ-i
-E-va-gon
 E-va-go-ras
 E-van-der
 e-van-ge-li-cus
@@ -6863,8 +6868,6 @@ E-van-thi-a
 E-van-thi-us
 E-var-chus
 E-va-thlus
-E-va-zæ
-E-vel-pi-des
 E-vel-pis-tus
 E-ve-nor
 E-ve-nos
@@ -6903,7 +6906,7 @@ ex-is-ti-mo
 ex-ob-ru-tus
 ex-ob-se-cro
 e-xo-di-um
-e-xo-dus
+E-xo-dus
 e-xor-ci-so
 e-xor-cis-ta
 e-xor-ci-zo
@@ -7441,7 +7444,7 @@ gy-næ-ce-um
 gyp-se-us
 Gy-the-um
 ha-be-at
-hae-mor-rho-i-a
+hæ-mor-rho-i-a
 ha-li-cas-trum
 ha-li-e-us
 ha-li-eu-ti-cus
@@ -7495,7 +7498,7 @@ Hi-an-te-us
 hi-a-re
 hi-e-mo
 hi-ems
-hie-ro-ny-mus
+Hie-ro-ny-mus
 hin-nu-le-us
 hi-o
 hip-pe-us
@@ -8300,7 +8303,7 @@ ind-u-ti-li-a
 ind-u-ti-li-bus
 ind-u-ti-lis
 ind-u-ti-li-um
-in-du-ti-o-ma-rus
+In-du-ti-o-ma-rus
 ind-u-tis
 ind-u-to
 ind-u-tor
@@ -10983,6 +10986,8 @@ iu-ris-pe-ri-tus
 ius-ti-ti-a
 ius-tum
 Ja-nus-pa-ter
+je-ju-ni-um
+jus-ti-ti-a
 jus-tum
 la-by-rin-the-us
 lac-ta-ne-us
@@ -11683,7 +11688,7 @@ nos-tris
 nos-tro-rum
 nos-trum
 no-vel-las-tra
-no-vem-bris
+No-vem-bris
 no-vis-si-me
 nu-ce-us
 nu-cle-us
@@ -12630,13 +12635,13 @@ Ob-si-a-nus
 ob-si-bi-lo
 ob-si-da-tus
 ob-si-de-o
-Ob-si-di-æ
 ob-si-di-a-lis
 Ob-si-di-a-nus
 ob-si-di-o
 ob-si-di-o-na-lis
 ob-si-di-or
 ob-si-di-um
+Ob-si-di-us
 ob-si-do
 ob-si-gna-ti-o
 ob-si-gna-tor
@@ -13209,7 +13214,7 @@ Pe-ne-us
 pen-tas-pas-ton
 pen-ta-sphæ-rum
 Pen-ta-teu-chum
-pen-te-cos-tes
+Pen-te-cos-tes
 Pen-the-us
 per
 pe-ra
@@ -14519,6 +14524,7 @@ pot-e-rit
 pot-e-ri-tis
 pot-e-ro
 pot-e-runt
+pot-es
 pot-est
 pot-es-tas
 pot-es-te
@@ -16731,6 +16737,7 @@ pro-di-ti-o-ni
 pro-di-ti-o-ni-bus
 pro-di-ti-o-nis
 pro-di-ti-o-num
+pro-di-ti-o-rum
 pro-di-ti-os
 pro-di-tis
 pro-di-ti-um
@@ -18105,9 +18112,10 @@ re-lan-gu-is-ti
 re-lan-gu-is-tis
 re-lan-gu-it
 re-li-cum
-re-li-cu-om
+re-li-cu-os
+re-li-cu-um
 re-li-cu-us
-re-li-quom
+re-li-quos
 re-li-quum
 re-li-quus
 re-pan-di-ros-trus
@@ -18503,7 +18511,7 @@ se-sce-na-ri-us
 Se-sos-tris
 ses-qui-pe-da-ne-us
 seu
-Seur-bi
+Se-ur-bi
 Seu-thes
 seu-tlo-pha-ce
 Seu-tlu-sa
@@ -20713,6 +20721,7 @@ su-per-po-no
 su-per-po-si-ti-o
 su-per-pos-tu-la-ti-o
 su-per-pro-i-ci-o
+su-per-pro-ji-ci-o
 su-per-qua-dri-par-ti-ens
 su-per-qua-dri-quin-tus
 su-per-quam
@@ -21255,7 +21264,7 @@ teu-cri-on
 Teu-cris
 Teu-cri-us
 Teu-crus
-Teur-ni-a
+Te-ur-ni-a
 Teu-ta-na
 Teu-ta-ni
 Teu-ta-tes

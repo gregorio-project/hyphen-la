@@ -346,7 +346,7 @@ abs-ti-nen-to
 abs-ti-nen-tor
 abs-ti-nen-tur
 abs-ti-neo
-abs-ti-neo-ra
+abs-ti-neor
 abs-ti-ne-re
 abs-ti-ne-rem
 abs-ti-ne-re-mi-ni
@@ -371,7 +371,6 @@ abs-ti-ne-to
 abs-ti-ne-tor
 abs-ti-ne-to-te
 abs-ti-ne-tur
-abs-ti-ni
 abs-ti-nue-ram
 abs-ti-nue-ra-mus
 abs-ti-nue-rant
@@ -776,6 +775,7 @@ anas-ce-va
 anas-ce-vas-ti-cus
 an-chis-trum
 an-cis-trum
+aneu-rys-ma
 an-gus-ta-tus
 an-gus-te
 an-gus-tiæ
@@ -800,7 +800,8 @@ apo-ca-tas-ta-ti-cus
 apo-crus-ti-cus
 Apo-laus-tus
 apol-li-na-ris-tæ
-Apos-co-peuon
+apo-lo-gis-mos
+apo-phleg-ma-tis-mos
 apo-sphra-gis-ma
 apos-ta-sia
 apos-ta-ta
@@ -816,6 +817,9 @@ apos-to-li-ce
 apos-to-li-cus
 apos-to-lo-rum
 apos-to-lus
+apo-te-les-ma
+apo-te-les-ma-ti-ce
+apo-te-les-ma-ti-cus
 Ara-bas-træ
 ar-guis-ti
 ar-guis-tis
@@ -939,6 +943,7 @@ aus-tro-afri-cus
 aus-tro-no-tius
 aus-tro-no-tus
 ba-las-trum
+bap-tis-mi
 ba-si-lis-cum
 be-ne-di-xis-ti
 bi-lus-tris
@@ -1021,6 +1026,7 @@ cas-tro
 cas-trum
 ca-tlas-tri
 Cays-tros
+ce-leus-ma
 ce-leus-tes
 Ces-tria
 ces-tron
@@ -1035,6 +1041,7 @@ Choas-pes
 choas-pi-tes
 choas-pi-tis
 cho-ro-ci-tha-ris-tria
+chris-ma-te
 Chris-tus
 chry-soas-pi-des
 cir-cum-lus-tro
@@ -1579,7 +1586,9 @@ elin-gua-vis-tis
 em-plas-tra-tio
 em-plas-tro
 em-plas-trum
+epi-ci-tha-ris-ma
 epi-gram-ma-tis-ta
+epi-me-ris-mos
 epis-ce-nium
 epis-cep-sis
 epis-co-pa-lis
@@ -1612,7 +1621,9 @@ es-to-te
 es-trix
 eu-cha-ris-tia
 eu-cha-ris-ti-con
+Euel-pis-tus
 Eu-nos-ti-dæ
+eu-nu-chis-mus
 eu-ro-aus-ter
 eu-ro-aus-tri
 Eu-rys-the-nes
@@ -1771,6 +1782,7 @@ ias-pi-deus
 ias-pis
 ias-pius
 ias-po-nyx
+idio-tis-mus
 Idis-ta-vi-sus
 Ig-na-tius
 ig-neus
@@ -2176,6 +2188,7 @@ iu-ris-pe-ri-tus
 ius-ti-tia
 ius-tum
 Ja-nus-pa-ter
+jus-ti-tia
 jus-tum
 Læs-try-go-nes
 Læs-try-go-nius
@@ -2279,7 +2292,7 @@ mag-ni-fi-co
 mag-ni-fi-cus
 mag-ni-tu-do
 mag-nus
-maius-cu-lus
+ma-ius-cu-lus
 ma-ni-fes-ta-vit
 ma-ni-fes-ten-tur
 Mars-pi-ter
@@ -2647,7 +2660,7 @@ Pau-sis-tra-tus
 pau-xil-lis-per
 pe-des-tris
 pen-ta-spas-ton
-pen-te-cos-tes
+Pen-te-cos-tes
 per-aces-co
 per-ad-ules-cens
 per-an-gus-te
@@ -2834,6 +2847,7 @@ præ-tri-vis-ti
 præ-tri-vis-tis
 Præ-xas-pes
 pro-cas-tria
+pro-ce-leus-ma-ti-cus
 pro-ces-tria
 prod-am-bu-la-vis-ti
 prod-am-bu-la-vis-tis
@@ -2975,6 +2989,7 @@ res-ti-cu-la
 res-tio
 res-tis
 Reu-dig-ni
+rheu-ma-tis-mus
 ro-bus-teus
 ros-tra
 ros-tra-lis
@@ -3035,6 +3050,7 @@ sis-tra-tus
 sis-tri-fer
 sis-tri-ger
 sis-trum
+so-lœ-cis-mis
 so-phis-tria
 sos-pes
 sos-pi-ta
