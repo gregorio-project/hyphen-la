@@ -226,16 +226,15 @@ function readAccentedWords(fileName,list)
    local inputStream = assert(io.open(fileName,"r"))
    io.input(inputStream)
    for line in io.lines() do
-      if containsAccent(line) then
-         local word = removeAccent(line)
-         if list[word] then
-            -- print('Duplicate in file "'..fileName..'": '..list[word].."/"..line)
-            -- duplicate = true
-         else
-            list[word] = line
-         end
-      else
+      if not containsAccent(line) then
          print('Entry without accent in file "'..fileName..'": '..line)
+      end
+      local word = removeAccent(line)
+      if list[word] and list[word] == line then
+         print('Duplicate in file "'..fileName..'": '..list[word])
+         duplicate = true
+      else
+         list[word] = line
       end
    end
 end
