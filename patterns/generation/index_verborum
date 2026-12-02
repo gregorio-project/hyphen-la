@@ -70,6 +70,7 @@ ab-noctō,1intr
 ab-normis,AI2
 ab-nuō,3,ab-nuī
 ab-nūtō,1
+Abobus,D2	ThLL
 ab-oleō,2,ab-olēvī,ab-olitum
 ab-olēscō,3intr,ab-olēvī
 ab-olitiō,D3
@@ -260,8 +261,12 @@ ad-lēvō,1
 ad-loquium,D2N
 ad-luō,3,ad-luī
 ad-miniculum,D2N
+ad-mīror,1
 ad-mittō,3,ad-mīsī,ad-missum
+ad-moneō,2,ad-monuī,ad-monitum
+Adobin	ThLL
 ad-ob-ruō,3,ad-ob-ruī,ad-ob-rutum
+ad-ob-rutiō,D3
 ad-olēscō,3intr,ad-olēvī,ad-ultum
 Adonāi
 Adōne͡us,D2
@@ -313,6 +318,8 @@ ad-ūs-que
 ad-vehō,3,ad-vēxī,ad-vectum
 ad-vena,D1
 ad-veniō,4intr,ad-vēnī,ad-ventum
+ad-ventus,D4
+ad-versus,AC3
 ad-vesperāscit,3,ad-vesperāvit
 adytum,D2N
 Æacidēius,AI3
@@ -682,7 +689,9 @@ Antōniānus,AI3
 Antōniaster,D2,Antōniastrī
 Antōnius,AI3
 antruō,1intr
+anus,D4
 anxius,AC3
+Aobia	ThLL
 aperiō,4,aperuī,apertum
 apertus,AC3
 Aphare͡us,D2
@@ -717,6 +726,7 @@ apo^stolus,D2
 apo-stropha,D1
 apo-tomē,D1
 appāreō,2intr,appāruī,appāritum
+appellō,1
 Appennīni-cola,D1
 Appennīni-gena,D1
 Appennīnus,D2
@@ -741,14 +751,17 @@ arbor,D3
 arbuteus,AI3
 arca,D1
 arcārius,AI3
+arceō,2,arcuī
 arcessō,3,arcessīvī,arcessītum
 archa,D1
 archæus,AI3
 arch-angelicus,AI3
 arch-angelus,D2
 archārius,AI3
+arch-iāter,D2,arch-iātrī
 arch^iere͡us,D2
 archi-triclīnus,D2
+Arcobrigēnsis,AI2
 arcus,D4
 ārdeō,2,ārsī,ārsum
 ārdēscō,3intr,ārsī
@@ -758,6 +771,7 @@ Areī,D2	Gaffiot
 Ārēius,AI3	ThLL
 arēnāceus,AI3
 arēna,D1
+Areobinda	ThLL
 argentum,D2N
 argūmentum,D2N
 argyr^aspides,D3gr,argyr^aspidum
@@ -827,6 +841,7 @@ a^splēnos,D2
 asprēdō,D3
 a-spuō,3
 aspūrgō,1
+assequor,3,assecūtus
 assignō,1
 assimilis,AI2
 assum,VI,affuī,affutūrus
@@ -886,6 +901,8 @@ at-quī́n
 atrōcitās,D3
 atrōx,AC1,atrōcis
 Attēius,D2
+attexō,3,attexuī,attextum
+attingō,3,attigī,attāctum
 auctor,D3
 auctōritās,D3
 audācia,D1
@@ -979,6 +996,8 @@ Bethlehem
 Bethlehēmum,D2N
 Bethlēm
 Bethphegor	Deut 3,29
+bi-archus,D2
+Biās,D3,Biantis
 bi-dēns,AI1
 bi-ennis,AI2
 bi-ennium,D2N
@@ -1164,8 +1183,10 @@ centiēs
 centum
 centuriō,D3
 cephalæa,D1
+Cercobūlus	ThLL
 cēreus,AI3
 Cerfennia,D1
+Ceribobus	ThLL
 cernō,3,crēvī,crētum
 certāmen,D3N
 certō,1
@@ -1188,6 +1209,7 @@ chēr^agra,D1
 Chimærēus,AI3
 chīr^agra,D1
 chlamys,D3,chlamydis
+Chlodoberthus	ThLL
 chlōriōn,D3,chlōriōnis
 Chlōris,D3,Chlōridis
 chœrogryllus,D2
@@ -1201,6 +1223,7 @@ chorus,D2
 cibus,D2
 cignus,D2
 cinerāceus,AI3
+cinericius,AI3
 cinnameus,AI3
 Circēiēnsis,AI2
 Circēiī,D2	utrum "ē" (OLD, Lewis/Short, Georges) an "ĕ" (ThLL, Gaffiot 2016)?
@@ -1343,10 +1366,12 @@ cīvīlis,AI2
 cīvis,D3
 cīvitās,D3
 clādēs,D3,clādis
+clāmō,1
 clāmor,D3
 clārus,AC3
 classis,D3
 claudō,3,clausī,clausum
+Cleobūlus,D2
 Cleo^strata,D1
 Cleo^stratus,D2
 cloāca,D1
@@ -1423,6 +1448,7 @@ collactāneus,D2
 collaudō,1
 collēga,D1
 colliciæ,D1
+colligō,3,collēgī,collēctum
 colliquiæ,D1
 collis,D3
 collocātiō,D3
@@ -1442,6 +1468,11 @@ colossicoteros,AI2
 colossicus,AI3
 colossus,D2
 com
+coma,D1
+Comāgēnis	civitas Austriaca (= Tulln), Stowasser
+com-bibō,3,com-bibī
+com-bibō,D3
+com-bīnō,1
 combūrō,3,combussī,combustum
 com-edō,3,com-ēdī,com-ēssum
 com-edō,3,com-ēdī,com-ēsum
@@ -1467,12 +1498,16 @@ com-itissa,D1
 com-itium,D2N
 com-itō,1
 comma,D3N,commatis
+com-marcēscō,3intr,com-marcuī
 commējō,1
 commeletō,1intr
 commemorātiō,D3
+com-memorō,1
 commercium,D2N
 commereō,2,commeruī,commeritum
 comminus
+com-mittō,3,com-mīsī,com-missum
+comō,1
 cōmō,3,cōmpsī,cōmptum
 cōmœdia,D1
 compectum,D2N
@@ -1589,6 +1624,7 @@ cōn-secō,1,cōn-secuī,cōn-sectum
 cōn-secrāneus,D2
 cōn-sequia,D1
 cōn-sequius,AI3
+cōn-sequor,3,cōn-secūtus
 cōn-sīderō,1
 cōn-signō,1
 cōnsilium,D2N
@@ -1626,11 +1662,14 @@ cōnsulō,3,cōnsuluī,cōnsultum
 con-tāgiō,D3
 con-tāgium,D2N
 con-tāminō,1
+con-temnō,3,con-tempsī,con-temptum
+con-tendō,3,con-tendī,con-tentum
 con-testātiō,D3
 con-testis,D3
 con-testor,1
 con-tingō,3,con-tigī,con-tāctum
 cōntiō,D3
+cōntiōnor,1
 contrā
 con-tractābiliter
 con-tractiō,D3
@@ -1655,9 +1694,12 @@ cō-nūbium,D2N
 cōnus,D2
 con-valēscō,3intr,con-valuī
 con-vehō,3,con-vēxī,con-vectum
+con-veniō,4,con-vēnī,con-ventum
 con-versātiō,D3
 con-vertō,3,con-vertī,con-versum
 con-vortō,3,con-vortī,con-vorsum
+co-operīmentum,D2N
+co-operiō,3M,co-operuī,co-opertum
 co-ōrdinātiō,D3
 co-orior,4,co-ortus
 co-ōrnō,1
@@ -1684,6 +1726,7 @@ crēbēscō,3intr,crēbuī
 crēbrēscō,3intr,crēbruī
 crēdō,3,crēdidī,crēditum
 creō,1
+creobūla,D1
 crēscō,3intr,crēvī,crētum
 Cre^sphontēs,D1
 crībrō,1
@@ -1693,6 +1736,8 @@ crispiō,4intr
 crispō,1
 crispus,AC3
 croceus,AI3
+Crodobertus	ThLL
+Crommyū-acris,D3,Crommyū-acridis	promunturium Cypri
 cruciātus,D4
 cruci-fīgō,3,cruci-fīxī,cruci-fīxum
 cruciō,1
@@ -1712,6 +1757,7 @@ culpa,D1
 cultus,D4
 cum
 cum-que
+cūnctor,1
 cūnctus,AI3
 cuneātim
 cuneātiō,D3
@@ -1761,6 +1807,7 @@ Dædalus,D2
 daīmōn,AI1,daīmonis
 damnō,1
 dampnō,1
+Daobtio	ThLL
 da^phnē,D1
 da^phno^īdēs,D3,da^phno^īdis
 Da^phnūsa,D1
@@ -1779,7 +1826,10 @@ dē-cernō,3,dē-crēvī,dē-crētum
 deciēns
 deciēs
 decimus,N
+dē-cipiō,3M,dē-cēpī,dē-ceptum
 dē-clārō,1
+dē-co-operīmentum,D2N	ThLL
+dē-co-operiō,3M,dē-co-operuī	ThLL
 decōrus,AC3
 dē-crētum,D2N
 decumus,N
@@ -1796,6 +1846,7 @@ dē-fēnsiō,D3
 dē-ferō,VI,dē-tulī,dē-lātum
 dē-ficiō,3M,dē-fēcī,dē-fectum
 dē-fīniō,4
+dē-fungor,3,dē-fūnctus
 dē-gemō,3
 dē-gener,AI1,dē-generis
 dē-geniō,1
@@ -1837,12 +1888,15 @@ dē-jūrātiō,D3
 dē-jūrium,D2N
 dē-jūrō,1intr
 dē-juvō,1
+dē-lectō,1
 dēleō,2,dēlēvī,dēlētum
 dēliciæ,D1
 dē-linquiō,D3
 dē-liquiō,D3
 dē-liquium,D2N
 dēlūbrum,D2N
+dē-marcēscō,3intr
+dēm-archus,D2
 dē-mēns,AC1
 d-ēmō,3,d-ēmpsī,d-ēmptum
 dēmogrammate͡us,D2
@@ -1860,15 +1914,18 @@ de-orsum
 de-orsus
 dē-per-dō,3,dē-per-didī,dē-per-ditum
 dē-per-eō,VI,dē-per-iī,dē-per-itum
+dē-pōnō,3,dē-posuī,dē-positum
 dē-que
 dē-rēctus,AI3
 dē-rigō,3,dē-rēxī,dē-rēctum
 dē-sanguinō,1
 dē-scendō,3intr,dē-scendī,dē-scēnsum
+dē-scobīnō,1
 dē-scrībō,3,dē-scrīpsī,dē-scrīptum
 dē-sīderium,D2N
 dē-sīderō,1
 dē-signātiō,D3
+dē-sinō,3,dē-siī,dē-situm
 dē-spernō,3
 dē-spērō,1
 dē-spiciō,3M,dē-spexī,dē-spectum
@@ -1955,6 +2012,7 @@ dicō,1
 dīcō,3,dīxī,dictum
 dictamnus,D2
 dictātor,D3
+dictum,D2N
 di-dra^chma,D3N,di-dra^chmatis
 didra^chmum,D2N
 Didyma
@@ -1979,6 +2037,7 @@ dī-jugium,D2N
 dī-jugō,1
 dī-jūnctus,AI3
 dī-jungō,3,dī-jūnxī,dī-jūnctum
+dī-ligō,3,dī-lēxī,dī-lēctum
 dī-lūceō,2intr
 dī-lūcēscō,3intr,dī-lūxī
 dī-lūculum,D2N
@@ -2200,6 +2259,7 @@ diūtius
 diū-turnus,AC3
 dī-verbium,D2N
 dīves,AC1,dīvitis
+dī-vexō,1
 dī-vidō,3,dī-vīsī,dī-vīsum
 dīvīnātiō,D3
 dīvīnō,1
@@ -2383,6 +2443,7 @@ Elīseus,D2
 ē-lixus,AI3
 ellychnium,D2N
 ē-loquium,D2N
+ē-marcēscō,3intr,ē-marcuī
 Emmanūēl
 emō,3,ēmī,ēmptum
 ēmolumentum,D2N
@@ -2457,6 +2518,8 @@ equitō,1
 equus,D2
 Erasi^stratus,D2
 Erechthe͡us,D2
+ēricīnus,AI3
+ēricius,D2
 ē-rigō,3,ē-rēxī,ē-rēctum
 ērināceus,D2
 ērinācius,D2
@@ -2573,6 +2636,7 @@ ev^angelizātor,D3
 ev^angelizō,1
 Ev^angelus,D2
 ē-veniō,4intr,ē-vēnī,ē-ventum
+ē-ventus,D4
 Evias,D3,Eviadis
 Evius,D2
 evœ	Allen, Vox Latina, p. 63
@@ -2610,6 +2674,7 @@ ex-īstimō,1
 ex-īstumō,1
 ex-ob-secrō,1intr
 ex^odium,D2N
+Ex-odus,D2
 ex-olēscō,3intr,ex-olēvī,ex-olētum
 ex-onerō,1
 ex-opīnissō,1intr
@@ -2631,10 +2696,16 @@ ex-ōsus,AI3
 exōticus,AI3
 ex-pedītus,AC3
 ex-pējūrō,1
+ex-pellō,3,ex-pulī,ex-pulsum
+ex-perīmentō,1
+ex-perīmentōsus,AI3
+ex-perīmentum,D2N
+ex-perior,3M,ex-pertus
 ex-per-jūrō,1intr
 ex-plicō,1
 ex-plicō,1,ex-plicuī,ex-plicitum
 ex-plōrō,1
+ex-poscō,3,ex-poposcī
 ex-pressus,AC3
 ex-prētus,AI3
 ex-primō,3,ex-pressī,ex-pressum
@@ -2643,6 +2714,7 @@ ex-sequiālis,AI2
 ex-sequiārium,D2N
 ex-sequior,1
 ex-sequium,D2N
+ex-sistō,3,ex-stitī
 ex-spēs
 ex-sprētus,AI3
 ex-stinguō,3,ex-stīnxī,ex-stīnctum
@@ -2698,6 +2770,7 @@ facilis,AC2
 facinus,D3,facinoris
 faciō,3M,fēcī,factum
 factiō,D3
+factum,D2N
 facultās,D3
 Faleriī,D2
 fallō,3,fefellī
@@ -2724,6 +2797,7 @@ faux,D3,faucis
 febricitō,1intr
 febris,D3,febrim
 fēlīx,AC1,fēlīcis
+fēmina,D1
 fenestella,D1
 fenestra,D1
 fenestrō,1
@@ -2760,6 +2834,7 @@ fīnitumus,AI3
 fīō,VI
 firmus,AC3
 flāgitium,D2N
+flectō,3,flexī,flexum
 flōreō,2intr,flōruī
 flōreus,AI3
 flūmen,D3N
@@ -2780,6 +2855,7 @@ fors,D3,fortis
 fortāsse
 fortāssis
 fortis,AC2
+fortitūdō,D3
 fortuītus,AI3
 fortūna,D1
 forum,D2N
@@ -2851,6 +2927,8 @@ gaudeō,2,gāvīsus
 gaudium,D2N
 gener,D2,generī
 genō,3,genuī,genitum
+genus,D3N,generis
+gerō,3,gessī,gestum
 gibbus,AI3
 gignō,3,genuī,genitum
 glōria,D1
@@ -2863,6 +2941,7 @@ Grāiocelī,D2
 Grāius,AI3
 Grāju-gena,D1
 Grājus,AI3	Goelzer
+grātus,AC3
 gravis,AC2
 Gytheātēs,D1
 Gythēum,D2N
@@ -2897,6 +2976,8 @@ Henōch	Lc 3,37
 Hērāclēa,D1
 Herenniānus,AI3
 Herennius,AI3
+hēricīnus,AI3
+hēricius,D2
 Hērōdēs,D3,Hērōdis
 Hērōdiānus,AI3
 Hēro^stratus,D2
@@ -2953,8 +3034,10 @@ holus-ātrum,D2N
 holus,D3N,holeris
 homi-cīda,D1
 homi-cīdium,D2N
+homō,D3,hominis
 honestus,AC3
 Horātius,D2
+hōro-scopus,D2
 hortor,1
 hospes,D3,hospitis
 hospitālis,AC2
@@ -3001,6 +3084,7 @@ ibī-dem
 ībis,D3,ībim
 ibrida,D1
 Ībycus,D2
+ictericus,AI3
 Īdalium,D2N
 Īdalius,AI3
 id-circō
@@ -3022,6 +3106,7 @@ ignis,D3
 igni-spicium,D2N
 i-gnōrātiō,D3
 i-gnōrō,1
+i-gnōtus,AC3
 īliceus,AI3
 īligneus,AI3
 īlignus,AI3
@@ -3029,9 +3114,13 @@ i-gnōrō,1
 ille,P
 imāgō,D3
 imber,D3,imbris
+imitor,1
 immējō,3intr
+immemor,AI1,immemoris
+immortālis,AI2
 impediō,4
 impediō,4,impediī
+impellō,3,impulī,impulsum
 imperātor,D3
 imperium,D2N
 imper-jūrātus,AI3
@@ -3040,6 +3129,7 @@ impetus,D4
 im-portūnus,AC3
 impræ-jūdicātus,AI3
 im-prīmīs
+improbus,AC3
 imprō-spectus,AI3
 imprō-sper,AI3,imprō-spera
 imprō-speritās,D3
@@ -3250,6 +3340,7 @@ in-ex-stīnctus,AC3
 in-ex-stirpābilis,AI2
 in-ex-superābilis,AC2
 in-ex-trīcābilis,AC2
+īn-fāns,D3,īn-fantis
 īn-ferō,VI,in-tulī,illātum
 īnferus,AC3
 īn-fīnītus,AI3
@@ -3257,6 +3348,7 @@ in-ex-trīcābilis,AC2
 īnfrā
 īn-fringō,3,īn-frēgī,īn-frāctum
 in-geniōsus,AC3
+in-genium,D2N
 in-grātus,AC3
 in-gredior,3M,in-gressus
 in-hospitālis,AI2
@@ -3290,6 +3382,7 @@ in-jussū
 in-jussus,AI3
 in-jūstitia,D1
 in-jūstus,AC3
+in-nectō,3,in-nexuī,in-nexum
 innuleus,D2
 in-ob-audientia,D1
 in-ob-dormībilis,AI2
@@ -3344,6 +3437,8 @@ in-re-quiētus,AI3
 īn-sum,VI,īn-fuī
 in-teger,AC3,in-tegra
 in-tegritās,D3
+intellegō,3,intellēxī,intellēctum
+in-tendō,3,in-tendī,in-tentum
 inter
 inter-æstuāns,AI1
 inter-æstuō,1intr
@@ -3422,6 +3517,7 @@ inter-spīrātiō,D3
 inter-stīnctus,AI3
 inter-stitium,D2N
 inter-sum,VI,inter-fuī
+inter-trīmentum,D2N
 interulus,AI3
 inter-undātus,AI3
 inter-ūsūrium,D2N
@@ -3491,6 +3587,7 @@ in-uxōrus,AI3
 in-vādō,3,in-vāsī,in-vāsum
 in-vehō,3,in-vēxī,in-vectum
 in-victus,AI3
+in-vidia,D1
 in-vītō,1
 in-vītus,AC3
 in-volātus,D4
@@ -3510,6 +3607,7 @@ iōta
 Īphigenīa,D1
 Īphis,D3,Īphidis
 ipse,P
+īra,D1
 īrāscō,3,īrātus
 īrenācius,D2
 Ireseum,D2N
@@ -3557,6 +3655,7 @@ Jacetānī,D2
 jaciō,3M,jēcī,jactum
 Jācōbus,D2
 jactāns,AI1
+jactō,1
 Jair	Deut 3,14
 Jairītēs,D3,Jairītum
 jājūnō,1intr
@@ -3607,9 +3706,12 @@ Jordānēs,D3,Jordānis
 Jōsēch	Lc 3,26
 Jōsēph
 Jōsuē	Deut 3,21
+jubeō,2,jussī,jussum
+jūcundus,AC3
 Jūdæa,D1
 Jūdæus,D2
 Jūdaicus,AI3
+jūdicium,D2N
 jūdicō,1
 jugum,D2N
 jūnctus,AC3
@@ -3623,6 +3725,7 @@ jūrō,1
 jūs,D3N,jūris
 jūs-jūrandum,D2N
 jusquiamus,D2
+jūstitia,D1
 jūstus,AC3
 juvāmentum,D2N
 Juvāo
@@ -3645,6 +3748,8 @@ juvō,1,jūvī,jūtum
 jūxtā
 jūxtim
 Kalendæ,D1
+labor,D3
+labōrō,1
 labyrinthēus,AI3
 labyrinthicus,AI3
 labyrinthus,D2
@@ -3653,6 +3758,7 @@ lacus,D4
 lædō,3,læsī,læsum
 Læ^strȳgones,D3gr,Læ^strȳgonum
 Læ^strȳgonius,AI3
+lætitia,D1
 lævō,1
 Lāiadēs,D1
 lāicus,D2
@@ -3668,6 +3774,8 @@ Lāodicēnsis,AI2
 Lāodicīa,D1	Apc 1,11
 laqueus,D2
 larignus,AI3
+laterīcius,AI3
+laterītius,AI3
 Latiālis,AI1,Latiālis
 Latiar,D3N,Latiāris
 Latiāris,AI1,Latiāris
@@ -3687,6 +3795,7 @@ lectus,D2
 legiō,D3
 lēgis-lātor,D3
 lēgis-perītus,D2
+legō,3,lēgī,lēctum
 lēgulēius,D2	Lewis/Short: "lēgŭlēïus"
 lēgulējus,D2	Goelzer
 leio^strea,D1
@@ -3716,6 +3825,7 @@ leucopœcilos,D2
 Leu^ctra,D2N
 le|unculus,D2
 Leusaba,D1
+levis,AC2
 levō,1
 lēvō,1
 līber,AC3,lībera
@@ -3723,6 +3833,7 @@ Līberālia,D3N,Līberālium
 liber,D2,librī
 libet,2,libitum
 libet,2,libuit
+libīdō,D3
 licet,2,licitum
 licet,2,licuit
 lignum,D2N
@@ -3791,6 +3902,7 @@ lūna,D1
 Lūnēnsis,AI2
 luō,3,luī,luitum
 lūx,D3,lūcis
+lūxuria,D1
 ly^chnobius,D2
 Lycūrgēī,D2
 Lycūrgīdēs,D1
@@ -3861,6 +3973,7 @@ malus,AC3
 malvāceus,AI3
 malvācius,AI3
 malva,D1
+mandō,1
 mānēs,D3,mānium
 manifestō,1
 manifestus,AC3
@@ -3904,6 +4017,8 @@ mela-spermon,D2N
 membrum,D2N
 meminī,VP
 memor,AC1,memoris
+memoria,D1
+memorō,1
 Menander,D2,Menandrī
 Menandrēus,AI3
 Menandricus,AI3
@@ -3925,6 +4040,7 @@ mēnsūra,D1
 mēnsūrō,1
 menta,D1
 mentha,D1
+mentior,4
 mercēnārius,AI3
 mercēnnārius,AI3
 mercēs,D3,mercēdis
@@ -3941,6 +4057,9 @@ me^spilus,D2
 Metagōge͡us,D2
 mētior,4,mēnsus
 met^opa,D1
+metōpo-scopus,D2
+metuō,3,metuī,metūtum
+metus,D4
 meus,P
 mīcro-sphærum,D2N
 migrō,1
@@ -3965,6 +4084,7 @@ miscellāneus,AI3
 misceō,2,miscuī,mistum
 misceō,2,miscuī,mixtum
 miser,AC3,misera
+miseria,D1
 miseri-cors,AI1,miseri-cordis
 mittō,3,mīsī,missum
 Mnēvis,D3,Mnēvidis
@@ -3975,10 +4095,12 @@ Mōabītis,D3,Mōabītidis
 mōbilis,AC2
 mōbilitās,D3
 mōbilitō,1
+modus,D2
 mœchor,1
 mœnia,D3N,mœnium
 molosso-spondīos,D2
 monachus,D2
+mon-archia,D1
 mona^stria,D1
 moneō,2,monuī,monitum
 mono^phthongus,AI3
@@ -4002,15 +4124,23 @@ mōnstrōsus,AC3
 mōnstrum,D2N
 mōnstruōsus,AC3
 montānus,AI3
+morbus,D2
+morior,3M,mortuus,moritūrus
 mor^phnos,D2
+mors,D3,mortis
+mortālis,AI2
+mortuus,AI3
 mōs,D3,mōris
 Mōsēius,AI3
 Mōsēs,D3,Mōsis
+mōtus,D4
+moveō,2,mōvī,mōtum
 Mōȳsēs,D3,Mōȳsis
 mulceō,2,mulsī,mulsum
 mulctra,D1
 mulctrāria,D2N
 mulctrum,D2N
+mulier,D3,mulieris
 multi-jugis,AI2
 multi-jugus,AI3
 multi-loquium,D2N
@@ -4025,6 +4155,7 @@ mūnerō,1
 Mūsa,D1
 mūs,D3,mūris
 mūseiārius,D2	utrum "ū" (Lewis/Short, Georges, Gaffiot 2016) an "ŭ" (ThLL, OLD)?
+mūtō,1
 Myiagros,D2
 Myiagrus,D2
 Myiōdēs,D3,Myiōdis
@@ -4037,6 +4168,8 @@ Nāias,D3,Nāiadis
 Nāicus,AI3
 Nāis,D3,Nāidis
 nāris,D3
+narrō,1
+nāscor,3,nātus
 nātiō,D3
 Nāzaræus,D2
 Nāzarēnus,AI3
@@ -4164,6 +4297,7 @@ nōscō,3,nōvī,nōtum
 nōs,P
 noster,P
 nostrās,AI1,nostrātis
+nōtus,AC3
 novem
 novēnī,N
 nov-ennis,AI2
@@ -4187,6 +4321,8 @@ num-quid-nam
 nunc
 nunci-ne
 nun-quam
+nūntiō,1
+nūntius,D2
 nū-per
 nūptiæ,D1
 nus-quam
@@ -4232,6 +4368,7 @@ ob-līcus,AI3
 ob-linō,3,ob-lēvī,ob-litum
 ob-līquitās,D3
 ob-līquus,AI3
+ob-līvīscor,3,ob-lītus
 ob-loquium,D2N
 ob-mordeō,2
 ob-murmurō,1
@@ -4322,6 +4459,7 @@ ob-trūsiō,D3
 ob-tueor,2
 ob-tūnsitās,D3
 ob-tūnsus,AC3
+ob-tūrō,1
 ob-tūsitās,D3
 ob-tūsus,AC3
 ob-ultrōneus,AI3
@@ -4364,6 +4502,8 @@ octōgiēs
 octōgintā
 octō-jugis,AI2
 octōnī,N
+oculus,D2
+odium,D2N
 ōdī,VP,ōsum
 odōrō,1
 Œcle͡us,D2
@@ -4372,6 +4512,7 @@ odōrō,1
 œsypum,D2N
 offendō,3,offendī,offēnsum
 offerō,VI,ob-tulī,ob-lātum
+officium,D2N
 oiei
 Oīle͡us,D2
 ōlim
@@ -4380,16 +4521,24 @@ olus,D3N,oleris
 Olympia,D1
 Olympia,D2N
 Ōmega	Apc 1,8
+omittō,3,omīsī,omissum
 omnis,P
+opera,D1
+operīmentum,D2N
 operiō,4,operuī,opertum
 operor,1
 ōpiliō,D3
 oportet,2,oportuit
+opōsus,AI3	ThLL
+opperīmentum,D2N	ThLL
+opperior,3M,oppertus
 opportūnus,AC3
 ops,D3,opis
 optimās,D3,optimātis
+optō,1
 opto^strōtum,D2N
 op-tueor,2
+opus,D3N,operis
 ōrātor,D3
 orchēstra,D1
 ōrdinātus,AC3
@@ -4397,10 +4546,12 @@ orchēstra,D1
 orior,3M,ortus,oritūrus
 Ōrīthyia,D1
 ōrnō,1
+ōrō,1
 Orphe͡us,D2
 Or^phnē,D1
 ōsculor,1
 ōsculum,D2N
+ōs,D3N,ōris
 os,D3N,ossis
 o^sprātūra,D1
 o^spreos,D2
@@ -4426,6 +4577,7 @@ Ostrogothæ,D1
 Ostrogothus,D2
 o^strum,D2N
 o^strya,D1
+ōtium,D2N
 ovis,D3
 Pacidēiānus,D2
 Pactumējus,D2
@@ -4446,6 +4598,7 @@ Panchæus,AI3
 Panchāia,D1
 Panchāicus,AI3
 Panchāius,AI3
+pānis,D3
 Panopē,D1
 Paphlagō,D3,Paphlagonis
 Paphlagonia,D1
@@ -4459,6 +4612,7 @@ parēns,D3
 pariō,1
 pariō,3M,peperī,partum
 Paris,D3,Paridis
+parō,1
 pars,D3,partis
 Par-strȳmonia,D1
 Parthī,D2
@@ -4470,6 +4624,7 @@ pascha,D3N,paschatis
 pater,D3,patris
 pater-familiās,D3,patris-familiās
 patior,3M,passus
+patri-archa,D1
 pauci-loquium,D2N
 paullus,AC3
 paulus,AC3
@@ -4489,6 +4644,7 @@ pē-jūrō,1
 pē-jūrus,AI3
 Pēlēius,AI3
 Pēle͡us,D2
+pellō,3,pepulī,pulsum
 penātēs,D3,penātium
 Pēnele͡us,D2
 Pēnelopa,D1
@@ -4605,6 +4761,7 @@ per-hiemō,1intr
 per-honestus,AI3
 per-hūmānus,AI3
 periboētos,AI2
+Pericīromenē,D1	ThLL
 Periclēs,D3,Periclis
 perīclitābundus,AI3
 perīclitātiō,D3
@@ -4674,6 +4831,7 @@ per-made-faciō,3M,per-made-fēcī
 per-magnus,AC3
 per-maneō,2intr,per-mānsī,per-mānsum
 per-mējō,3,per-mīxī
+per-mittō,3,per-mīsī,per-missum
 per-modestus,AI3
 per-mulceō,2,per-mulsī,per-mulsum
 perna,D1
@@ -4742,8 +4900,10 @@ Perse͡us,D2
 Persīdæ,D1
 per-spiciō,3M,per-spexī,per-spectum
 per-strepō,3,per-strepuī
+per-suādeō,2,per-suāsī,per-suāsum
 per-trāns-eō,VI,per-trāns-iī
 per-trāns-eō,VI,per-trāns-īvī
+per-turbō,1
 per-turpis,AI2
 pērula,D1
 per-ungō,3,per-ūnxī,per-ūnctum
@@ -4812,6 +4972,7 @@ Phœbus,D2
 Phœnīca,D1
 Phœnīceus,AI3
 Phœnīcius,AI3
+phœnīcobalanus,D2
 Phœnissa,D1
 Phœnīx,D3,Phœnīcis
 phōnēma,D3N,phōnēmatis
@@ -4840,6 +5001,7 @@ pīstrīnārius,D2
 pi^strīx,D3
 pituinus,AI3
 pityinus,AI3
+placeō,2intr,placuī,placitum
 Placidēiānus,D2
 plaustrārius,AI3
 plaustrum,D2N
@@ -4869,6 +5031,7 @@ pœniō,4
 pœniō,4,pœniī
 Pœnus,AI3
 pōlejum,D2N
+polliceor,2,pollicitus
 polyneuron,D2N
 polypleurus,AI3
 Pompēius,AI3
@@ -4888,6 +5051,7 @@ por-tenti-loquium,D2N
 por^thme͡us,D2
 por^thmos,D2
 porticus,D4
+portō,1
 pōscō,3,popōscī
 possum,VI,potuī
 post
@@ -4977,6 +5141,7 @@ præ-jūdicō,1
 præ-jūrātiō,D3
 præ-juvō,1,præ-jūvī
 præ-mōnstrātiō,D3
+præ-ob-tūrō,1
 præ-possum,VI,præ-potuī
 præ-potēns,AI1
 præ-pōtō,1
@@ -5082,7 +5247,10 @@ præ-volō,1intr
 præ-vortō,3,præ-vortī,præ-vorsum
 Præxa^spēs,D3,Præxa^spis
 prā^gmaticus,AI3
+precēs,D3,precum
+precor,1
 prehendō,3,prehendī,prehēnsum
+pre-marcēscō,3intr
 pre^sbyter,D2,pre^sbyterī
 prex,D3,precis
 Priāpēius,AI3
@@ -5121,8 +5289,11 @@ prīmum-dum
 prīmus,N
 prīnceps,AI1,prīncipis
 prior,AI2
+prīscus,AI3
+prīstinus,AI3
 pri^stis,D3,pri^stim
 prīvi-gnus,D2
+probus,AC3
 prō-castria,D2N
 prō-cēdō,3intr,prō-cessī,prō-cessum
 prō-cestria,D2N
@@ -5166,6 +5337,7 @@ pro-ficīscor,3,pro-fectus
 pro-fiteor,2,pro-fessus
 pro-fugiō,3M,pro-fūgī,pro-fugitum
 prō-gnātus,AI3
+pro-hibeō,2,pro-hibuī,pro-hibitum
 pro-in
 pro-inde
 prō-jactō,1
@@ -5186,6 +5358,10 @@ prō-mīscuus,AI3
 prō-mīsquē
 prope
 propior,AC2
+prō-pōnō,3,prō-posuī,prō-positum
+prō-positiō,D3
+prō-positīvus,AI3
+prō-positor,D3
 propter
 propter-eā
 prō-pungō,3
@@ -5238,6 +5414,7 @@ Prōtagorās,D1
 prō-tectiō,D3
 prōto-magister,D2,prōto-magistrī
 prūdēns,AC1
+prūdentia,D1
 prytanēum,D2N
 Psemetnepserphreus,D2
 pseud-anchūsa,D1
@@ -5267,6 +5444,7 @@ pseudo-liquidus,AI3
 Pseudolus,D2
 pseudomenos,D2
 pseudo-monachus,D2
+pseudo-narcissus,D2	ThLL
 pseudo-nardus,D2
 pseudo-patum,D2N
 pseudo-peri^pterus,AI3
@@ -5286,6 +5464,7 @@ pseudo-urbānus,AI3
 pseudo-zmaragdus,D2
 pūblicus,AI3
 pudeō,2,puduī,puditum
+puella,D1
 puer,D2,puerī
 pugna,D1
 pugnus,D2
@@ -5309,6 +5488,7 @@ pūri-ficātōrius,AI3
 pūri-ficō,1
 pūri-ficus,AI3
 pūri-fluus,AI3
+putō,1
 Pyrrhēum,D2N
 Pyrrhus,D2
 Pȳthagorās,D1
@@ -5594,11 +5774,20 @@ rārus,AC3
 rāster,D2,rāstrī
 rāstrārius,AI3
 rāstrum,D2N
+ratiō,D3
 re-cēnseō,2,re-cēnsuī,re-cēnsītum
 re-cēnseō,2,re-cēnsuī,re-cēnsum
 re-ciperō,1
 re-cipiō,3M,re-cēpī,re-ceptum
 re-citō,1
+re-cōgitō,1intr
+re-co-gnōscō,3,re-co-gnōvī,re-co-gnitum
+re-colligō,3,re-collēgī,re-collēctum
+re-colō,3,re-coluī,re-cultum
+re-com-mentor,1
+re-con-ciliō,1
+re-con-cinnō,1
+re-coquō,1,re-coxī,re-coctum
 re-cordor,1
 re-crispō,1
 rēctor,D3
@@ -5622,6 +5811,7 @@ red-argūtiō,D3
 rēdārius,D2
 red-au-spicō,1intr
 redditor,D3
+red-dō,3,red-didī,red-ditum
 reddō,3,reddidī,redditum
 reddūcō,3,reddūxī,redductum
 reddux,D3,redducis
@@ -5724,6 +5914,7 @@ re-lābor,3,re-lāpsus
 re-linquō,3,re-līquī,re-lictum
 re-liquiæ,D1
 re-liquus,AI3
+re-mittō,3,re-mīsī,re-missum
 re-mūnerātiō,D3
 re-mūnerātor,D3
 re-mūnerātrīx,D3
@@ -5740,6 +5931,7 @@ re-quiēs,D3,re-quiētis
 re-quiētiō,D3
 re-quiētōrium,D2N
 re-quiētus,AC3
+re-quīrō,3,re-quīsīvī,re-quīsītum
 re-scrībō,3,re-scrīpsī,re-scrīptum
 re-sculpō,3,re-sculpsī
 rēs,D5
@@ -5826,6 +6018,7 @@ rōbur,D3N,rōboris
 rōburneus,AI3
 rōbus,AI3
 rōbusteus,AC3
+rōbustus,AC3
 rōdō,3,rōsī,rōsum
 rogō,1
 romphæa,D1
@@ -5853,6 +6046,7 @@ saiō,D3
 salignus,AI3
 salveō,2intr
 salvō,1
+salvus,AI3
 Samarēus,AI3
 Samarīa,D1
 Samnīs,D3,Samnītis
@@ -5866,6 +6060,9 @@ sandaracinus,AI3
 sanguis,D3,sanguinis
 sangui-sūga,D1
 sangui-sūgia,D1
+sānus,AC3
+sapiēns,AC1
+sapientia,D1
 Sapphicus,AI3
 Sapphō
 Sarāpīa,D2N
@@ -5926,6 +6123,7 @@ scāla,D1
 scē^ptrum,D2N
 schola,D1
 sciade͡us,D2
+scientia,D1
 scindō,3,scidī,scissum
 sciō,4
 sciō,4,sciī
@@ -6122,6 +6320,9 @@ senātus,D4
 senex,AC1,senis
 senex,D3,senis
 sēnī,N
+senior,D3
+sententia,D1
+sentiō,4,sēnsī,sēnsum
 septem
 septem-mēstris,AI2
 septem-vīc-ennis,AI2
@@ -6254,6 +6455,7 @@ Sīgēius,AI3
 Sīgēus,AI3
 signi-ficō,1
 signum,D2N
+silentium,D2N
 siliqua,D1
 siliquastrēnsis,AI2
 siliquastrum,D2N
@@ -6274,6 +6476,7 @@ silvula,D1
 similis,AC2
 sim-plex,AC1,sim-plicis
 simul
+simulō,1
 singulus,N
 Sinōpa,D1
 Sinōpēnsis,AI2
@@ -6305,6 +6508,8 @@ solli-citō,1
 sōl-sequia,D1
 sōl-sequium,D2N
 sōlus,AC3
+somnus,D2
+sors,D3,sortis
 Sōsitheus,D2
 sōspes,AI1,sospitis
 spa^sma,D3N,spa^smatis
@@ -6312,9 +6517,12 @@ spa^smus,D2
 spa^sticus,AI3
 spatha,D1
 speciēs,D5
+spectō,1
 spectrum,D2N
 sperma,D3N,spermatis
 spermaticus,AI3
+spērō,1
+spēs,D5
 sphæra,D1
 sphēra,D1
 splēn,D3,splēnis
@@ -6340,6 +6548,7 @@ stāgnum,D2N
 Staiēnus,D2
 stanneus,AI3
 stannum,D2N
+statuō,3,statuī,statūtum
 ste^gnus,AI3
 stillō,1
 stola,D1
@@ -6365,6 +6574,8 @@ struō,3,strūxī,strūctum
 Strȳmō,D3
 Strȳmonis,D3,Strȳmonidis
 Strȳmonius,AI3
+studeō,2intr,studuī
+studium,D2N
 stulti-loquium,D2N
 suādeō,2,suāsī,suāsum
 suāvis,AC2
@@ -6398,6 +6609,8 @@ sub-itus,AC3
 subium,D2N
 sub-jaceō,2intr,sub-jacuī
 sub-jiciō,3M,sub-jēcī,sub-jectum
+sub-jugō,1
+sub-jungō,3,sub-jūnxī,sub-jūnctum
 Sub-laqueum,D2N
 sub-levō,1
 sub-līmis,AC2
@@ -6407,9 +6620,12 @@ sub-mējō,1intr
 sub-mergō,3,sub-mersī,sub-mersum
 sub-mōrōsus,AI3
 sub-ne-uter,P
+subō,1intr
 sub-obscēnus,AI3
 sub-ob-scūrus,AI3
 sub-odiōsus,AI3
+sub-oleō,2intr
+sub-olēs,D3,sub-olis
 sub-ōrnō,1
 sub-rēpō,3,sub-rēpsī,sub-rēptum
 sub-rīdeō,2intr,sub-rīsī,sub-rīsum
@@ -6552,6 +6768,7 @@ super-in-tentor,D3
 super-in-terō,3
 super-in-undō,1intr
 super-in-ungō,3
+super-in-vehō,3
 super-irruō,3intr
 super-jaceō,2intr
 super-jaciō,3M,super-jēcī,super-jactum
@@ -6652,6 +6869,7 @@ supplōsiō,D3
 suppōnō,3,supposuī,suppositum
 supportō,1
 suppositiō,D3
+suppostrīx,D3
 suppressiō,D3
 supprimō,3,suppressī,suppressum
 supprōmus,D2
@@ -6715,6 +6933,8 @@ Sylvia,D1
 syn^alīphē,D1
 Syn^apo^thnē^scontes,D3gr,Syn^apo^thnē^scontum
 Syria,D1
+taceō,2,tacuī,tacitum
+tacitus,AI3
 tædeō,2intr,tæduī
 tædet,2,tæsum
 tæter,AC3,tætra
@@ -6738,6 +6958,7 @@ Tanais,D3,Tanaidis
 Tanais,D3,Tanaim
 Tanaum,D2N
 tan-dem
+tangō,3,tetigī,tāctum
 tan-quam
 Tantaleus,AI3
 Tantalidēs,D1
@@ -6766,6 +6987,8 @@ Tēius,AI3
 tēlis,D3,tēlin
 templum,D2N
 temptō,1
+tendō,3,tetendī,tēnsum
+tendō,3,tetendī,tentum
 tenebræ,D1
 tener,AC3,tenera
 tentō,1
@@ -6776,11 +6999,14 @@ tenuis,AC2
 ter
 Tēreidēs,D1
 Tēre͡us,D2
+tergum,D2N
 ter-jugus,AI3
 ternī,N
 terō,3,trīvī,trītum
 Ter^psichorē,D1
+terreō,2,terruī,territum
 terrestris,AI2
+terror,D3
 tertius,N
 ter-ūncius,D2
 ter-venē-ficus,D2
@@ -7024,6 +7250,10 @@ Tiberēius,AI3
 Tiberis,D3,Tiberim
 Tīmāsitheus,D2
 timeō,2,timuī
+timidus,AC3
+timor,D3
+tinnunculus,D2
+tinnungulus,D2
 tollō,3,sustulī,sub-lātum
 tomē,D1
 tondeō,2,totondī,tōnsum
@@ -7108,6 +7338,7 @@ trāns-austrīnus,AI3
 trāns-bibō,3
 trān-scendō,3,trān-scendī,trān-scēnsum
 trāns-cīdō,3,trāns-cīdī,trāns-cīsum
+trāns-cōlō,1
 trān-scrībō,3,trān-scrīpsī,trān-scrīptum
 Trāns-cudānī,D2
 trāns-currō,3,trāns-cucurrī,trāns-cursum
@@ -7170,6 +7401,7 @@ trāns-nō,1
 trāns-nūbō,3intr
 trāns-numerō,1
 trāns-padānus,AI3
+Trāns-padum,D2N
 trān-spectus,D4
 trāns-pellō,3,,trāns-pulsum
 trāns-per-tūsus,AI3
@@ -7234,6 +7466,7 @@ tri-jugus,AI3
 trīnus,N
 triodēius,AI3
 tri-plex,AI1,tri-plicis
+trīstis,AC2
 trīticeus,AI3
 trium-vir,D2,trium-virī
 tri-vium,D2N
@@ -7249,7 +7482,9 @@ tumulō,1
 tunc
 Tunēs,D3,Tunētis
 tū,P
+turba,D1
 turpi-loquium,D2N
+turpis,AI2
 turris,D3,turrim
 tūtus,AC3
 tuus,P
@@ -7534,6 +7769,7 @@ Vagennī,D2
 Vagiennī,D2
 vagi-pennis,AI2
 valdē
+valeō,2,valuī,valitum
 valēscō,3intr,valuī
 vāni-loquium,D2N
 Varguntējus,D2
@@ -7545,6 +7781,7 @@ Vē-diovis,D3
 Vēdiovis,D3
 Vēdius,AI3
 Vēdīus,D2
+vehemēns,AC1
 vehō,3,vēxī,vectum
 Vēī,D2
 Vēius,AI3
@@ -7568,12 +7805,15 @@ ventilābrum,D2N
 vēnum-dō,3,vēnum-didī,vēnum-datum
 vēnun-dō,3,vēnun-didī,vēnun-datum
 verbereus,AI3
+verbum,D2N
 vereor,2,veritus
 Vergilius,D2
 vēri-loquium,D2N
 vērī-similis,AI2
 verni-roseus,AI3
+versor,1
 vertīgō,D3
+vertō,3,vertī,versum
 vērus,AI3
 vē-sānus,AC3
 vēsīca,D1
@@ -7584,10 +7824,12 @@ vesper,D2,vesperī
 vesperna,D1
 vespillō,D3
 vester,P
+vestis,D3
 vesti-spex,D3,vesti-spicis
 vesti-spica,D1
 vesti-spicus,D2
 vetus,AC1,veteris
+via,D1
 vīcēnī,N
 vīc-ennium,D2N
 vīcēnsimus,N
@@ -7596,26 +7838,36 @@ vīciēns
 vīciēs
 vīco-magister,D2,vīco-magistrī
 vīcus,D2
+videō,2,vīdī,vīsum
 vīgēsimus,N
 vigil,AC1,vigilis
 vīgintī
 vin-dex,D3,vin-dicis
 vin-dicō,1
+Vindobona,D1	caput Austriæ
+vīni-bua,D1
 vīpera,D1
 vīpereus,AI3
 virāceus,AI3
 vir,D2,virī
+virgō,D3
 virtūs,D3,virtūtis
 vīrus,D2N
 vīscus,D3N,vīsceris
 vīs,D3,vim
 vispillō,D3
+vīta,D1
+vitium,D2N
 vituperō,1
 vituperō,D3
 vīvō,3intr,vīxī,vīctum
+vīvus,AI3
+vocō,1
 volgus,D2N
 volō,VI,voluī
 volpēs,D3,volpis
+voluntās,D3
+voluptās,D3
 volva,D1
 volvō,3,volvī,volūtum
 volvula,D1
@@ -7623,8 +7875,10 @@ volvus,D2
 vōs,P
 voster,P
 voveō,2,vōvī,vōtum
+vōx,D3,vōcis
 vulgus,D2N
 vulpēs,D3,vulpis
+vultus,D4
 vulva,D1
 vulvula,D1
 xyst^archēs,D1
