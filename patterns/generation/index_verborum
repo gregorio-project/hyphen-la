@@ -786,7 +786,7 @@ arēna,D1
 Areobinda	ThLL
 argentum,D2N
 argūmentum,D2N
-argyr^aspides,D3gr,argyr^aspidum
+argyr-aspides,D3gr,argyr-aspidum
 Argyripa,D1
 Arima^spus,D2
 aringus,D2
@@ -888,10 +888,10 @@ a-stringō,3,a-strīnxī,a-strictum
 a^strion,D2N
 a^striōtēs,D1
 a^stri-sonus,AI3
-a^strologia,D1
-a^strologus,AI3
-a^stronomia,D1
-a^stronomicus,AI3
+a^stro-logia,D1
+a^stro-logus,AI3
+a^stro-nomia,D1
+a^stro-nomicus,AI3
 a^stro-scopia,D1
 a^strōsus,AI3
 a^strum,D2N
@@ -1224,9 +1224,9 @@ chamæsȳcē,D1
 chameunia,D1
 chaos,D2N
 charta,D1
-chēr^agra,D1
+chēr-agra,D1	= chīr-agra
 Chimærēus,AI3
-chīr^agra,D1
+chīr-agra,D1
 chlamys,D3,chlamydis
 Chlodiō,D3	rex Francorum, Gaffiot
 Chlodoberthus	ThLL
@@ -1373,7 +1373,7 @@ cisternīnus,AI3
 ci^sti-ber,AI3,ci^sti-bera
 cis-tiberēs,D3,cis-tiberum
 ci^sti-fer,AI3,ci^sti-fera
-ci^stophorus,D2
+ci^sto-phorus,D2
 citer,AC3,citra
 cithar^œda,D1
 cithar^œdicus,AI3
@@ -2968,7 +2968,7 @@ Gāja,D1
 Gājus,D2
 galbeus,D2
 Ganymēdēs,D3,Ganymēdis
-ga^strimargia,D1
+ga^stri-margia,D1
 gaudeō,2,gāvīsus
 gaudium,D2N
 gener,D2,generī
@@ -3077,7 +3077,7 @@ histrōnius,AI3
 Hi^stropolis,D3
 Hi^strus,AI3
 hiulcus,AI3
-holo^sphȳrātos,AI2
+holo-sphȳrātos,AI2
 holus-ātrum,D2N
 holus,D3N,holeris
 homi-cīda,D1
@@ -3865,7 +3865,7 @@ Le^sbōus,AI3
 Le^sbus,D2
 Lētōius,AI3
 Leucadius,AI3
-leuc^a^spis,AI1,leuc^a^spidis
+leuc-aspis,AI1,leuc-aspidis
 Leucippus,D2
 Leuco-æthiopes,D3gr,Leuco-æthiopum
 leucochrȳsos,D2
@@ -3877,7 +3877,7 @@ Leuconicus,AI3
 Leucopetra,D1
 leucophæātus,AI3
 leucophle^gmatia,D1
-leuc^ōpis,D3,leuc^ōpidis
+leuc-ōpis,D3,leuc-ōpidis
 leucopœcilos,D2
 Leu^ctra,D2N
 le|unculus,D2
@@ -4115,7 +4115,7 @@ me^spila,D1
 me^spilus,D2
 Metagōge͡us,D2
 mētior,4,mēnsus
-met^opa,D1
+met-opa,D1
 metōpo-scopus,D2
 metuō,3,metuī,metūtum
 metus,D4
@@ -4308,9 +4308,9 @@ neu
 neuras,D3,neuradis
 neuricus,AI3
 neurobatēs,D1
-neuro^īdes,D3N,neuro^īdis
-neuro^spaston,D2N
-neuro^spastos,D2
+neuro-īdes,D3N,neuro-īdis
+neuro-spaston,D2N
+neuro-spastos,D2
 neurotrōtus,AI3
 Neurus,D2
 ne-uter,P
@@ -4688,7 +4688,7 @@ Paphlagō,D3,Paphlagonis
 Paphlagonia,D1
 paradīsus,D2
 pār,AI1,paris
-para^scévē,D1
+para-scévē,D1
 parasīta,D1
 parasītaster,D2,parasītastrī
 parci-loquium,D2N
@@ -5083,7 +5083,7 @@ Pīrithous,D2
 Pisida,D1
 Pisidia,D1
 Pisidicus,AI3
-piss^a^sphaltos,D2
+piss-a-sphaltos,D2
 pi^stri-ger,AI3,pi^stri-gera
 pīstrīnārius,D2
 pi^strīx,D3
@@ -5510,10 +5510,10 @@ prūdentia,D1
 prytanēum,D2N
 Psemetnepserphreus,D2
 pseud-anchūsa,D1
-pseud-apo^stolus,D2
+pseud-apo-stolus,D2
 pseud-īsodomus,AI3
 pseudo-anchūsa,D1
-pseudo-apo^stolus,D2
+pseudo-apo-stolus,D2
 pseudo-ba^ptizātus,AI3
 pseudo-būnion,D2N
 Pseudo-catō,D3
@@ -6099,7 +6099,7 @@ rheubarbarum,D2N
 rheuma,D3,rheumatis
 rhomphæa,D1
 rhy^thmicus,AI3
-rhy^thmo^īdēs,AI1,rhy^thmo^īdis
+rhy^thmo-īdēs,AI1,rhy^thmo-īdis
 rhy^thmopœia,D1
 rhy^thmus,D2
 Ridagnus,D2
@@ -6361,7 +6361,7 @@ sēmi-līber,AI3,sēmi-lībera
 sēmi-lībra,D1
 sēmi-lixa,D1
 sēmi-mās,D3,sēmi-maris
-sēmi-met^opion,D2N
+sēmi-met-opion,D2N
 sēmi-mortuus,AI3
 sēminārium,D2N
 sēminātor,D3
