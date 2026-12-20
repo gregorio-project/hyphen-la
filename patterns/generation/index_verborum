@@ -78,6 +78,7 @@ abolla,D1
 ab-ōminō,1
 Ab-orīginēs,D3,Ab-orīginum
 ab-orior,4,ab-ortus
+ab-orīscor,3
 ab-ortiō,D3
 ab-ortīvus,AI3
 ab-ortus,D4
@@ -349,6 +350,7 @@ adytum,D2N
 ærārium,D2N
 āēr,D3,āeris
 ærūca,D1
+æruscō,1intr
 Æ^schriōn,D3,Æ^schriōnis
 Æ^schylēus,AI3
 Æ^schylus,D2
@@ -812,6 +814,7 @@ Arsinoiticus,AI3
 arti-fex,D3,arti-ficis
 artus,D4
 arvignus,AI3
+Arviragus,D2
 arx,D3,arcis
 a-scendō,3,a-scendī,a-scēnsum
 A^scra,D1
@@ -860,6 +863,7 @@ assignō,1
 assimilis,AI2
 assum,VI,affuī,affutūrus
 a-sternō,3,a-strāvī,a-strātum
+a^stero-scopia,D1
 a-stō,1intr,a-stitī
 a^straba,D1
 A^strabē,D1
@@ -1022,6 +1026,7 @@ bīnī,N
 bi-pālium,D2N
 bi-penni-fer,AI3,bi-penni-fera
 bi-pennis,AI2
+Biragillus	ThLL
 bis
 blā^chnon,D2N
 blandi-loquium,D2N
@@ -1237,6 +1242,7 @@ chœrogryllus,D2
 chorda,D1
 chorea,D1
 chorēa,D1
+chōr-epi-scopus,D2
 chorēus,D2
 Choreusus,AI3
 chorius,D2
@@ -1529,6 +1535,7 @@ com-memorātiō,D3
 com-memorō,1
 com-mercium,D2N
 com-mereō,2,com-meruī,com-meritum
+com-minīscor,3,com-mentus
 com-minus
 com-mittō,3,com-mīsī,com-missum
 comō,1
@@ -1743,6 +1750,7 @@ corporeus,AI3
 corpus,D3N,corporis
 corruptor,D3
 corruptrīx,D3
+coruscō,1
 cōrycēum,D2N
 cotīdiānus,AI3
 cotī-diē
@@ -1947,6 +1955,7 @@ de-orsus
 dē-per-dō,3,dē-per-didī,dē-per-ditum
 dē-per-eō,VI,dē-per-iī,dē-per-itum
 dē-pōnō,3,dē-posuī,dē-positum
+dē-poscō,3,dē-poposcī
 dē-que
 dē-rēctus,AI3
 dē-rigō,3,dē-rēxī,dē-rēctum
@@ -2152,6 +2161,7 @@ dis-jungō,3,dis-jūnxī,dis-jūnctum
 dis-pālor,1
 dis-pandō,3,dis-pandī,dis-pānsum
 dis-pār,AI1,dis-paris
+dis-parāscō,3intr
 dis-pāreō,2intr,dis-pāruī
 di-spargō,3,di-sparsī,di-sparsum
 dis-parilis,AI2
@@ -2497,6 +2507,7 @@ en-rhy^thmos,AI2
 eō-ad
 eō,VIintr,iī,itum
 eō,VIintr,īvī,itum
+Epēus,D2
 Ephesius,AI3
 Ephesus,D2
 Ephraim
@@ -2506,7 +2517,9 @@ epi-bolē,D1
 Epīcadus,D2
 epi-certomēsis,D3
 epi-chīrēma,D3N,epi-chīrēmatis
+Epicnēmidiī,D2	Gaffiot
 Epicratēs,D3,Epicratis
+Epictētus,D2
 Epicūrēa,D1
 Epicūreios,AI2	Georges
 Epicūrēus,AI3
@@ -2520,6 +2533,7 @@ epi-grammati^sta,D1
 epi-grammi^sta,D1
 Epimēthis,D3,Epimēthidis
 epi-nīcium,D2N
+epiōnicus,AI3	< epi- + ionicus
 epi-phōnēma,D3N,epi-phōnēmatis
 epi-rādion,D2N
 epi-rædium,D2N
@@ -2547,7 +2561,9 @@ epi-tomatārius,D2
 epi-tomē,D1
 epi-tomō,1
 Epitrepontes,D3gr,Epitrepontum
+Epium,D2N	Gaffiot
 epi-ūrus,D2
+Epīus,D2	= Epēus
 Epōpe͡us,D2
 epulæ,D1
 eques,D3,equitis
@@ -2612,6 +2628,7 @@ eudæmōn,AI1,eudæmonis
 eudiæos,D2
 Eudicus,D2
 Eudoxia,D1
+Euelpistus,D2	Gaffiot
 Eufronius,D2
 euge
 euhāns,AI1
@@ -2655,6 +2672,8 @@ Eurymedōn,D3,Eurymedontis
 Eurymedūsa,D1
 Eurynomē,D1
 Eurypylus,D2
+Eury-sthenēs,D3,Eury-sthenis
+Eurysthe͡us,D2
 Eurytiōn,D3,Eurytiōnis
 Eurytis,D3,Eurytidis
 Eurytus,D2
@@ -2838,6 +2857,7 @@ fāstus,AI3
 fateor,2,fassus
 fatīgō,1
 fāti-loquium,D2N
+fatīscō,3
 fātum,D2N
 faux,D3,faucis
 febricitō,1intr
@@ -2882,6 +2902,7 @@ firmus,AC3
 flāgitium,D2N
 flectō,3,flexī,flexum
 flōreō,2intr,flōruī
+flōrēscō,3intr
 flōreus,AI3
 flūmen,D3N
 fluō,3intr,flūxī,flūxum
@@ -2960,6 +2981,7 @@ furfurāceus,AI3
 fūror,1
 furor,D3
 fūrtum,D2N
+fuscō,1
 Gabriēl,D3,Gabriēlis
 Gāia,D1
 Gāiānus,AI3
@@ -2989,6 +3011,7 @@ Grāius,AI3
 Grāju-gena,D1
 Grājus,AI3	Goelzer
 grātus,AC3
+gravēscō,3intr
 gravis,AC2
 Gytheātēs,D1
 Gythēum,D2N
@@ -3000,6 +3023,7 @@ hæmo^ptyicus,AI3
 hæmorrhoia,D1
 hærēscō,3intr
 halieuticus,AI3
+halipleumōn,D3,halipleumōnis	utrum Gen. "ōnis" (Gaffiot 2016) an "ŏnis" (Georges, Lewis/Short)?
 hallelūja
 hapsis,D3,hapsīdis
 harēna,D1
@@ -3038,6 +3062,7 @@ Heuresis,D3
 heureta,D1
 heuretēs,D1
 heus
+hiāscō,3intr
 Hibēr,D3,Hibēris
 Hibēria,D1
 Hibēricus,AI3
@@ -3050,6 +3075,7 @@ Hiericūs,D3,Hiericūntis
 Hierōnymus,D2
 hinnuleus,D2
 hīnuleus,D2
+hiō,1
 Hippe͡us,D2
 Hippōnax,D3,Hippōnactis
 hirundineus,AI3
@@ -3877,8 +3903,10 @@ Leuconicus,AI3
 Leucopetra,D1
 leucophæātus,AI3
 leucophle^gmatia,D1
+leuco-phorum,D2N
 leuc-ōpis,D3,leuc-ōpidis
 leucopœcilos,D2
+Leuco-polis,D3
 Leu^ctra,D2N
 le|unculus,D2
 Leusaba,D1
@@ -4410,6 +4438,7 @@ ob-ex,D3,ob-icis
 ob-ganniō,4,ob-ganniī	= ogganniō
 ob-hærēscō,3intr,ob-hæsī,ob-hæsum
 obilla,D1
+ob-īrāscor,3,ob-īrātus
 obiter
 ob-jaceō,2intr,ob-jacuī
 ob-jectō,1
@@ -4688,6 +4717,7 @@ Paphlagō,D3,Paphlagonis
 Paphlagonia,D1
 paradīsus,D2
 pār,AI1,paris
+para-sceuē,D1
 para-scévē,D1
 parasīta,D1
 parasītaster,D2,parasītastrī
@@ -4705,6 +4735,7 @@ partior,4
 parvus,AC3
 pascha,D1
 pascha,D3N,paschatis
+pāscō,3,pāvī,pāstum
 pater,D3,patris
 pater-familiās,D3,patris-familiās
 patior,3M,passus
@@ -5579,6 +5610,7 @@ pūri-ficātōrius,AI3
 pūri-ficō,1
 pūri-ficus,AI3
 pūri-fluus,AI3
+pūtēscō,3intr,pūtuī
 putō,1
 pyelus,D2
 Pyrrhēum,D2N
@@ -7163,6 +7195,7 @@ tetra-stichos,AI2
 tetra-strophos,AI2
 tetra-stȳlos,AI2
 tetra-syllabus,AI3
+Teuchira,D1	Gaffiot
 Teuta,D1
 Teutana,D1
 Teutātēs,D1
@@ -7584,6 +7617,7 @@ triodēius,AI3
 tri-plex,AI1,tri-plicis
 trīstis,AC2
 trīticeus,AI3
+Tritopatre͡us,D2
 trium-vir,D2,trium-virī
 tri-vium,D2N
 Trōiadēs,D1
